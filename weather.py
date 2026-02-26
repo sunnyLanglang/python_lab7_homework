@@ -2,7 +2,7 @@ import requests
 
 # 1. 定义你的API密钥和想要查询的城市
 API_KEY = "b8f75bb31e0bbc0595666c4d1ce06565"  # 非常重要：请替换成你自己的密钥！
-CITY_NAME = "Chendu"  # 你可以改成任何城市，比如 "Beijing", "New York", "Tokyo"
+CITY_NAME = "Chengdu"  # 你可以改成任何城市，比如 "Beijing", "New York", "Tokyo"
 
 # 2. 构建请求URL
 #    - units=metric 表示使用公制单位（摄氏度），如果不加则默认是开尔文温度
